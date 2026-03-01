@@ -382,16 +382,6 @@ SELECT * FROM users;
 
 ---
 
-# 🎯 Designed For
-
-- Production workloads
-- DevOps portfolio
-- Terraform deployment
-- Interview explanation
-- Enterprise-ready architecture
-
----
-
 # 👨‍💻 Author
 
 Pradeep Reddy  
