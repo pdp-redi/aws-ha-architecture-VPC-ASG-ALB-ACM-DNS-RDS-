@@ -1,0 +1,17 @@
+aws_region             = "ap-south-2"
+project_name           = "three-tier-app-asg-ec2-alb-acm-route53-rds-mysql"
+environment            = "demo"
+ec2_ami                = "ami-02774d409be696d81" #"ami-0f58b397bc5c1f2e8" #ami-019715e0d74f695be
+instance_type          = "t3.micro"
+vpc_cidr               = "10.0.0.0/16"
+public_subnet_cidr     = ["10.0.1.0/24", "10.0.2.0/24"]
+private_subnet_cidr    = ["10.0.3.0/24", "10.0.4.0/24"]
+db_subnet_cidr         = ["10.0.6.0/24", "10.0.7.0/24"]
+desired_instance_count = "4"
+max_instance_count     = "5"
+min_instance_count     = "3"
+db_instance_type       = "db.t3.micro" 
+db_name                = "demodb"
+db_username            = "admin"
+db_password            = "admin123!"
+domain_name            = "pradeepredi.xyz" #example
